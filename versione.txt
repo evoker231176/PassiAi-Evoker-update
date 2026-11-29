@@ -1,4 +1,4 @@
-3.188.0
-"Attenua i miei spari/passi" (Solo IA e Dark 16) ora scende molto di piu'.
-- Oltre a togliere il centro, ai valori alti riduce anche il residuo laterale dei tuoi passi (che il Dark Spatial allargava), quindi piu' dB giu'.
-- Resta sempre un minimo di segnale (niente mute totale), niente rimbalzo a 100, non abbassa il volume generale di sistema, non tocca i plugin.
+3.189.0
+"Attenua i miei spari/passi" (Solo IA e Dark 16): ora NON abbassa piu' il volume generale.
+- Agisce solo sul segnale centrale (i tuoi suoni centrati); la parte laterale (nemici e volume generale) resta intatta.
+- Limite massimo di attenuazione -20 dB: forte ma senza affogare l'audio. Niente rimbalzo a 100, plugin non toccati.
