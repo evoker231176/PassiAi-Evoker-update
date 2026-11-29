@@ -1,4 +1,4 @@
-3.190.0
-"Attenua i miei spari/passi" (Solo IA e Dark 16): sganciato dall'uscita/bus generale.
-- Ora agisce SOLO sul canale Center in ingresso (canale 3, dove stanno i tuoi suoni). Gli altri 15 canali e l'uscita non si toccano: il volume generale del gioco resta.
-- Limite massimo sicuro -12 dB (non affoga), niente rimbalzo a 100, plugin non toccati.
+3.191.0
+"Attenua i miei spari/passi" (Solo IA e Dark 16): ora taglia dove arrivano davvero i tuoi suoni.
+- Il canale 3 discreto era vuoto; i tuoi suoni stanno nel centro-comune dei canali anteriori (FL/FR). Il taglio agisce li' (parte centrale di FL/FR + centro discreto).
+- Non tocca i canali laterali/posteriori ne' l'uscita generale. Limite -12 dB, niente rimbalzo a 100, plugin intatti.
