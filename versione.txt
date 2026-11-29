@@ -1,3 +1,3 @@
-3.192.0
-Dark 16: ora "Attenua i miei spari/passi" funziona come su Solo IA.
-Prima il taglio veniva annullato dal compressore del preset (Norm): adesso agisce dopo la catena, solo sul centro (i tuoi suoni), con limite -12 dB. I lati e il volume generale restano intatti. Solo IA non e' stato toccato.
+3.193.0
+IA passi piu' potente su Solo IA.
+Piu' sensibile: soglia piu' bassa, parte subito e tiene il passo piu' a lungo (meno buchi). Intervento piu' forte: alzata fino a 20 dB con tetto di sicurezza. Non abbassa il volume generale, non tocca i lati/posteriori, nessun rimbalzo e nessun plugin toccato.
