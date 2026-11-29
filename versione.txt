@@ -1,4 +1,3 @@
-3.182.0
-Slider "Solo canale Center" (7.1, 7.1 Pro, 7.1 HeSuVi): ora e' collegato davvero.
-- Il guadagno viene applicato DIRETTAMENTE sul canale Center (buf[2] = index 2 = canale 3 dal cavo), nel punto in cui i canali arrivano dal cavo virtuale, non piu' solo nello stadio testa.
-- Spostandolo 0-100% cambia davvero il livello del Center. Gli altri canali restano invariati.
+3.183.0
+Rimosso lo slider doppione "Solo canale Center" nelle schede 7.1, 7.1 Pro e 7.1 HeSuVi.
+- Resta solo il controllo "Centro" originale (nei Livelli dei canali), che ora agisce direttamente sul canale Center all'ingresso dal cavo.
