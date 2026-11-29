@@ -1,4 +1,4 @@
-3.186.0
-Rimossa da Solo IA la prova canali "Abbassa i miei passi" (attenuazione di un canale) che non funzionava.
-- Tolti l'interruttore e gli slider relativi; nessuna attenuazione di canale viene piu' scritta nella catena.
-- I tuoi plugin audio esistenti (SilentShots, Ninja, Compressore, Ambience, renderer, Dark Step, Dark Spatial, PeakGuard) restano intatti. Dark 16 non era interessato.
+3.187.0
+Nuovo controllo stabile "Attenua i MIEI spari/passi" su Solo IA e Dark 16.
+- Agisce sul segnale ATTIVO (uscita binaurale), togliendo la componente centrale dove stanno i TUOI suoni centrati (arma, passi). I nemici ai lati/dietro restano.
+- Niente rimbalzo a 100, non azzera il volume generale, non tocca i tuoi plugin. 0 = niente, alza per sentirti meno.
