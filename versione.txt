@@ -1,4 +1,4 @@
-3.184.0
-Lo slider "Centro" ora modifica DAVVERO il suono centrale.
-- Agisce sia sul canale centro discreto dal cavo, sia sulla componente centrale comune di FL/FR (il "centro fantasma" dove il gioco ripiega il centro quando il canale discreto e' vuoto).
-- La parte direzionale di FL/FR resta invariata. A 100% nessun cambiamento, scendendo abbassa il centro.
+3.185.0
+Lati e Dietro ora sono collegati al guadagno reale (come Davanti).
+- Tutti i livelli canale (Davanti, Centro, Lati, Dietro) vengono applicati all'ingresso dal cavo audio virtuale, nel punto in cui i canali arrivano, non piu' solo allo stadio testa.
+- Lati agisce su SL/SR, Dietro su RL/RR: spostandoli 0-100% cambiano davvero. Il SUB resta invariato.
