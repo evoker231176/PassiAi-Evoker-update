@@ -1,3 +1,4 @@
-3.183.0
-Rimosso lo slider doppione "Solo canale Center" nelle schede 7.1, 7.1 Pro e 7.1 HeSuVi.
-- Resta solo il controllo "Centro" originale (nei Livelli dei canali), che ora agisce direttamente sul canale Center all'ingresso dal cavo.
+3.184.0
+Lo slider "Centro" ora modifica DAVVERO il suono centrale.
+- Agisce sia sul canale centro discreto dal cavo, sia sulla componente centrale comune di FL/FR (il "centro fantasma" dove il gioco ripiega il centro quando il canale discreto e' vuoto).
+- La parte direzionale di FL/FR resta invariata. A 100% nessun cambiamento, scendendo abbassa il centro.
