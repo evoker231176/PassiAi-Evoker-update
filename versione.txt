@@ -1,4 +1,4 @@
-3.185.0
-Lati e Dietro ora sono collegati al guadagno reale (come Davanti).
-- Tutti i livelli canale (Davanti, Centro, Lati, Dietro) vengono applicati all'ingresso dal cavo audio virtuale, nel punto in cui i canali arrivano, non piu' solo allo stadio testa.
-- Lati agisce su SL/SR, Dietro su RL/RR: spostandoli 0-100% cambiano davvero. Il SUB resta invariato.
+3.186.0
+Rimossa da Solo IA la prova canali "Abbassa i miei passi" (attenuazione di un canale) che non funzionava.
+- Tolti l'interruttore e gli slider relativi; nessuna attenuazione di canale viene piu' scritta nella catena.
+- I tuoi plugin audio esistenti (SilentShots, Ninja, Compressore, Ambience, renderer, Dark Step, Dark Spatial, PeakGuard) restano intatti. Dark 16 non era interessato.
