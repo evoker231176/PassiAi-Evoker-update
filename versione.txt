@@ -1,3 +1,3 @@
-3.198.0
-Solo IA: tolto il blocco causato dalla IA. Basta tagli, volume bassissimo e scoppi.
-La rete della IA ora gira su un thread a parte, fuori dal filo audio: le raffiche del cavo non la bloccano piu' e non mandano in vuoto l'uscita. L'intervento resta morbido (niente salti). Dark 16 e gli altri profili non toccati, nessun rimbalzo, plugin non toccati.
+3.199.0
+Diagnostica audio: ora l'app registra dove si rompe.
+Contatori leggeri nel motore (underrun del buffer, drop di campioni, ingresso saltato dal cavo, errori, picchi di volume fuori soglia) visibili in Impostazioni di Windows e scritti in Documenti\PassiAI Evoker\diagnostica.txt da un thread a parte (mai sul filo audio). Mandami quel file dopo una prova e capiamo il colpevole. Nessun rimbalzo, plugin non toccati.
