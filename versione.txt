@@ -1,4 +1,4 @@
-3.187.0
-Nuovo controllo stabile "Attenua i MIEI spari/passi" su Solo IA e Dark 16.
-- Agisce sul segnale ATTIVO (uscita binaurale), togliendo la componente centrale dove stanno i TUOI suoni centrati (arma, passi). I nemici ai lati/dietro restano.
-- Niente rimbalzo a 100, non azzera il volume generale, non tocca i tuoi plugin. 0 = niente, alza per sentirti meno.
+3.188.0
+"Attenua i miei spari/passi" (Solo IA e Dark 16) ora scende molto di piu'.
+- Oltre a togliere il centro, ai valori alti riduce anche il residuo laterale dei tuoi passi (che il Dark Spatial allargava), quindi piu' dB giu'.
+- Resta sempre un minimo di segnale (niente mute totale), niente rimbalzo a 100, non abbassa il volume generale di sistema, non tocca i plugin.
