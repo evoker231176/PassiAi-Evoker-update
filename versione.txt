@@ -1,3 +1,3 @@
-3.195.0
-Audio comune a tutti i profili (7.1 e 16): via i botti secchi e l'audio che cala.
-Tolto il taglio duro sull'uscita (ora soft-clip morbido sui picchi). Quando il buffer d'uscita si svuota non azzera piu' di colpo: dissolvenza morbida e rientro graduale. Inseguitore del buffer piu' reattivo, cosi va in vuoto molto meno. Nessun rimbalzo, plugin non toccati.
+3.196.0
+Audio stabile su tutti i profili: basta singhiozzo e volume bassissimo.
+Riserva del buffer d'uscita piu' ampia (40 ms, 10 ms col ritardo minimo): assorbe i pacchetti a raffica e la jitter, cosi il buffer non si svuota piu' e il volume resta pieno. Inseguitore piu' morbido attorno al target. Rientro dolce e soft-clip solo sui picchi di riaggancio. Nessun rimbalzo, plugin non toccati.
