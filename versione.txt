@@ -1,4 +1,4 @@
-3.189.0
-"Attenua i miei spari/passi" (Solo IA e Dark 16): ora NON abbassa piu' il volume generale.
-- Agisce solo sul segnale centrale (i tuoi suoni centrati); la parte laterale (nemici e volume generale) resta intatta.
-- Limite massimo di attenuazione -20 dB: forte ma senza affogare l'audio. Niente rimbalzo a 100, plugin non toccati.
+3.190.0
+"Attenua i miei spari/passi" (Solo IA e Dark 16): sganciato dall'uscita/bus generale.
+- Ora agisce SOLO sul canale Center in ingresso (canale 3, dove stanno i tuoi suoni). Gli altri 15 canali e l'uscita non si toccano: il volume generale del gioco resta.
+- Limite massimo sicuro -12 dB (non affoga), niente rimbalzo a 100, plugin non toccati.
