@@ -1,3 +1,3 @@
-3.197.0
-Solo IA: nuovo pulsante "Bypass Plugin DLL" nella barra in alto.
-Spegne/riaccende al volo i plugin DLL solo su Solo IA, senza modificarli: con il bypass il ciclo audio resta leggero e non blocca, cosi' spariscono i tagli (audio che va e viene), il volume bassissimo e gli scoppi forti causati dai plugin. Pallino verde = plugin attivi, ambra = bypass. Nessun rimbalzo, Dark 16 e gli altri profili non toccati.
+3.198.0
+Solo IA: tolto il blocco causato dalla IA. Basta tagli, volume bassissimo e scoppi.
+La rete della IA ora gira su un thread a parte, fuori dal filo audio: le raffiche del cavo non la bloccano piu' e non mandano in vuoto l'uscita. L'intervento resta morbido (niente salti). Dark 16 e gli altri profili non toccati, nessun rimbalzo, plugin non toccati.
