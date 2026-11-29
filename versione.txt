@@ -1,4 +1,3 @@
-3.180.0
-Sistemati due bug del volume (tutte le schede):
-- Il volume al minimo ora azzera davvero l'audio (mute reale) su ATK, 7.1, 7.1 Pro, 7.1 HeSuVi, Dark 16 e Solo IA.
-- Solo IA: niente piu' rimbalzo a 100 quando porti il volume in basso; il volume di pagina e' separato dal test dei canali.
+3.181.0
+Schede 7.1 (7.1, 7.1 Pro, 7.1 HeSuVi): aggiunto uno slider dedicato SOLO al canale Center (index 2) verso il cavo virtuale, 0-100%.
+- Front L/R, Side L/R, Rear L/R e LFE restano completamente invariati.
