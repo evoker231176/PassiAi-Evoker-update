@@ -1,6 +1,4 @@
-3.179.0
-Solo IA — "Abbassa i miei passi" ora con SELETTORE DI CANALE:
-- Prima era fisso sul canale 3, ma nel tuo setup il 3 porta troppa roba e abbassava tutto.
-- Ora puoi scegliere QUALE canale abbassare (1-16): provali uno a uno finche' cala SOLO la tua roba (passi/arma tuoi) e non tutto.
-- Quando trovi il canale giusto, quello e' il tuo "solo io". Resta salvato.
-- C'e' anche "Quanto giu'" per dosarlo.
+3.180.0
+Sistemati due bug del volume (tutte le schede):
+- Il volume al minimo ora azzera davvero l'audio (mute reale) su ATK, 7.1, 7.1 Pro, 7.1 HeSuVi, Dark 16 e Solo IA.
+- Solo IA: niente piu' rimbalzo a 100 quando porti il volume in basso; il volume di pagina e' separato dal test dei canali.
