@@ -1,3 +1,3 @@
-3.209.0
-Controllati tutti i profili: niente piu' tagli duri nel codice nostro.
-Corretti gli ultimi 4 punti che potevano fare click o scoppi sui picchi: il limitatore dell'EQ cuffie di ATK 16 (scendeva di colpo) e gli anti-clip di Competitivo, Competitivo Pro ed Evoker Spatial (tagliavano duro). Ora tutti morbidi. Vale per ATK, 7.1, 7.1 Pro, 7.1 HeSuVi, Dark 16 e Solo IA. Plugin non toccati, nessun rimbalzo.
+3.210.0
+7.1: volume pulito, niente picchi che assordano.
+Il log del 7.1 mostrava 165 picchi in 13 minuti: il suono arrivava troppo forte in fondo. Ora c'e' un margine di -3 dB subito dopo la catena 7.1 e un anti-assordamento morbido a -1,5 dB che abbassa solo i colpi davvero forti e risale piano (niente pompaggio). Se ti serve piu' volume alza il cursore del 7.1: il margine resta. Plugin non toccati, nessun rimbalzo.
