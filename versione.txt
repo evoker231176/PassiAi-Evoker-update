@@ -1,2 +1,2 @@
-3.222.0
-Dark 16: lo slider Attenua i miei spari/passi ora abbassa SOLO il canale Centro vero del gioco, prima della catena, come su Solo IA. Nessun altro canale toccato e il volume generale non scende piu. Nel log: slider-centro.
+3.223.0
+Dark 16: lo slider Attenua i miei spari/passi ora segue il canale Centro vero del gioco. Quando sul Centro arrivano i tuoi spari o passi, li abbassa anche dopo la catena (fino a -12 dB), cosi il compressore del preset non li rialza. Quando il Centro tace non tocca niente: il volume generale non scende. Solo IA e i tuoi plugin non sono toccati. Nel log: tolto ai tuoi suoni.
