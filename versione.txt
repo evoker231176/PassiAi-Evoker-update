@@ -1,3 +1,3 @@
-3.210.0
-7.1: volume pulito, niente picchi che assordano.
-Il log del 7.1 mostrava 165 picchi in 13 minuti: il suono arrivava troppo forte in fondo. Ora c'e' un margine di -3 dB subito dopo la catena 7.1 e un anti-assordamento morbido a -1,5 dB che abbassa solo i colpi davvero forti e risale piano (niente pompaggio). Se ti serve piu' volume alza il cursore del 7.1: il margine resta. Plugin non toccati, nessun rimbalzo.
+3.211.0
+7.1 Pro: meno ritardo.
+Spento (una volta sola) il "Margine anti-gracchio" del 7.1 Pro: ora gli anti-picco morbidi fanno gia' quel lavoro, quindi il margine serviva solo a ritardare di circa 20 ms. Se senti gracchio puoi riaccenderlo dal suo interruttore nella pagina 7.1 Pro. Plugin non toccati, nessun rimbalzo.
