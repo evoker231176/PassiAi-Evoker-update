@@ -1,3 +1,3 @@
-3.201.0
-Diagnostica piu' precisa: ora vediamo DOVE muore il segnale.
-Il buffer risultava sano (underrun/drop/errori a zero): il problema e' nel segnale. Aggiunti al log il LIVELLO di ingresso e di uscita (dB) e un contatore dei blocchi che il cavo dichiara SILENZIOSI (gioco che non arriva al cavo = volume assente/interruzioni). Tolta la falsa "ingresso-saltato=1" di avvio (era normale). Rifai la prova e mandami il nuovo diagnostica.txt: se il livello ingresso e' basso il problema e' il cavo/instradamento, se e' alto ma l'uscita e' bassa e' la catena. Nessun rimbalzo, plugin non toccati.
+3.202.0
+Solo IA: tolto il pompaggio del guadagno IA (va e viene + scoppi).
+Col calcolo dell'IA su thread a parte, ingresso e uscita hanno clock diversi: Apply leggeva il guadagno per indice-fotogramma e prendeva valori sbagliati, da qui il pompaggio e gli scoppi. Ora la rete pubblica UN solo guadagno corrente e Apply lo smussa dolcemente: niente salti. Rifai la prova e mandami il nuovo log: se l'uscita resta sotto l'ingresso in modo FISSO e' il livello del renderer (tuo plugin) e lo alziamo lato volume. Nessun rimbalzo, plugin non toccati.
