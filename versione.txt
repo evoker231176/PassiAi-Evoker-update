@@ -1,2 +1,2 @@
-3.220.0
-Dark 16, preset Mod Passi Max Texture: nuova EQ Texture Zero 2, fatta per le 7Hz Zero 2 (corregge il loro buco a 5-7 kHz) e controllata sui file dei passi per materiale. Ferro, scale, piastrelle, cemento, terra, ghiaia, erba e ricariche tutti su; sub-bassi dei boati tagliati. Curva piu morbida di prima (massimo +4 dB invece di +6.7): meno lavoro per il Peak Guard, meno schiacciamento.
+3.221.0
+Dark 16: tolto l alza-passi nascosto ereditato dalla 16 SPARTA (Passi forti a +10 dB): era lui a far andare il volume su e giu. I passi nel Dark 16 li fanno Ninja, Dark Step ed Exciter del preset. La 16 SPARTA tiene il suo Passi forti. Nel log si vede passi-forti-16SPARTA=spento (Dark 16).
