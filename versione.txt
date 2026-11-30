@@ -1,2 +1,2 @@
-3.217.0
-ATK 16 canali: l alzata dei passi della IA sale di circa 1 dB (da +10 a +11 dB con la tua regolazione). Il resto non cambia: i botti li abbassa ATK, la IA alza solo i passi.
+3.218.0
+Dark 16: nuovo preset Mod Passi Max Texture (nella lista dei config del Dark 16). Passi al massimo: Dark Ninja al massimo, EQ Passi Max con tonfo 150-350 Hz e texture 1.5-5 kHz spinti, Dark Step sugli attacchi dei passi anche lontani, Dark Exciter sul 2-4 kHz. Spari e bombardamenti restano giu con Dark Shots pieno e Peak Guard. Gli altri preset non cambiano.
