@@ -1,2 +1,2 @@
-3.228.0
-Dark 16, spia dei tuoi passi: tolta l eco. Dopo ogni tuo passo la spia resta giu altri 200 ms per coprire anche la coda (riverbero), poi risale dolce in 150 ms. La coda viene abbassata meno (massimo -8 dB). Nemici e motore non cambiano.
+3.229.0
+Dark 16: tolta la tenuta di 200 ms della 3.228 perche ogni tanto copriva i passi dei nemici. La spia dei tuoi passi torna come nella 3.227.
