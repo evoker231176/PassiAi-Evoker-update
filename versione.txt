@@ -1,2 +1,2 @@
-3.234.0
-Dark 16, preset Mod Passi Max Texture: texture piu chiare e meno confusione. Compressore della catena a 0 (schiacciava i dettagli), Ninja dal 80 al 60 (alzava anche il fondo), Ambience al 39 (valore normale). Provato sulla tua registrazione: dettagli delle texture sul fondo da +6.5 a +8.4 dB, passi sopra il fondo da +0.6 a +1.5 dB, nessun picco in piu. Gli altri preset non cambiano.
+3.235.0
+Dark 16, spia dei tuoi passi: dopo la catena abbassa al massimo -6 dB invece di -24, cosi quando cammini i nemici davanti a te non vengono piu schiacciati. Prima della catena i tuoi passi restano abbassati come prima.
