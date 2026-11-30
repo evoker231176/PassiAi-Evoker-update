@@ -1,3 +1,3 @@
-3.202.0
-Solo IA: tolto il pompaggio del guadagno IA (va e viene + scoppi).
-Col calcolo dell'IA su thread a parte, ingresso e uscita hanno clock diversi: Apply leggeva il guadagno per indice-fotogramma e prendeva valori sbagliati, da qui il pompaggio e gli scoppi. Ora la rete pubblica UN solo guadagno corrente e Apply lo smussa dolcemente: niente salti. Rifai la prova e mandami il nuovo log: se l'uscita resta sotto l'ingresso in modo FISSO e' il livello del renderer (tuo plugin) e lo alziamo lato volume. Nessun rimbalzo, plugin non toccati.
+3.203.0
+Tolto il limitatore che faceva "va e viene", silenzio pulito, log sensato.
+Su ogni picco del renderer un limitatore abbassava TUTTA l'uscita per circa 80 ms: era questo a creare i cali e il pompaggio. Ora i picchi li arrotonda solo il soft-clip morbido, campione per campione. Quando il gioco tace l'uscita va a silenzio pulito (niente code a -300 dB) e il log non mostra piu' valori assurdi. Il livello ingresso a -99 nei log era il gioco che non mandava audio (menu/caricamenti), non un difetto. Nessun rimbalzo, plugin non toccati.
