@@ -1,3 +1,3 @@
-3.206.0
-Solo IA: volume piu' alto (+8 dB in piu', lato nostro) e tetto piu' morbido.
-Il log mostrava l'uscita mai sopra -12 dB: c'era margine, quindi altri +8 dB (in tutto +14 dB, i tuoi plugin non sono toccati). Con il volume piu' alto il Tetto puo' intervenire: ora scende in circa 2 ms invece che di colpo, cosi' non fa click ne' pompaggio. Il log ora scrive anche la versione dell'app. Nessun rimbalzo.
+3.207.0
+Solo IA: il volume all'avvio e' gia' quello dello slider.
+All'avvio dell'audio veniva caricata anche la configurazione della 16 SPARTA, che lasciava il suo tetto a -38 dB: per questo il 17 per cento suonava basso finche' non muovevi lo slider. Ora, se e' acceso Solo IA, subito dopo vengono rimessi i valori veri di Solo IA (volume, tetto, passi, attenua). Nessun rimbalzo, plugin non toccati.
