@@ -1,2 +1,2 @@
-3.216.0
-Nel log diagnostica, sotto la riga STADI, c e una riga IA: quanta parte del tempo la IA alza i passi, quanta abbassa il resto o i botti, di quanto al massimo, e se Ducking e Spari IA sono accesi, con spari riconosciuti e passi contati. Il suono non cambia.
+3.217.0
+ATK 16 canali: l alzata dei passi della IA sale di circa 1 dB (da +10 a +11 dB con la tua regolazione). Il resto non cambia: i botti li abbassa ATK, la IA alza solo i passi.
