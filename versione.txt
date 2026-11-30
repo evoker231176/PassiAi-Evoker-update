@@ -1,3 +1,3 @@
-3.204.0
-Trovato il vero colpevole: l'esaltatore "Passi forti" con un limitatore rotto.
-L'esaltatore dei passi (StepEnh), chiamato in uscita, aveva un limitatore che su OGNI picco abbassava di colpo TUTTA l'uscita e rientrava lentissimo: ecco "volume basso + va e viene + scoppi". Ora i picchi li arrotonda solo il soft-clip morbido. In piu' Solo IA non eredita piu' quell'esaltatore dalla 16 SPARTA (ha la sua IA). Nessun rimbalzo, plugin non toccati.
+3.205.0
+Solo IA: recuperato il volume basso (+6 dB dal nostro renderer).
+L'uscita restava ~20 dB sotto l'ingresso perche' il NOSTRO renderer binaurale esce basso (Master 0.454 + normalizzazione a monte). Aggiunto un recupero di +6 dB lato nostro (non tocca i tuoi plugin), con il soft-clip a proteggere i picchi: regola fine col cursore Volume. NOTA: nei log il LIV.ingresso che va a -99 per piu' secondi (es. 02:46:13-44) e' il GIOCO che manda silenzio (menu/alt-tab/caricamenti), non un difetto: l'ingresso arriva a zero senza che il cavo segnali SILENT. Nessun rimbalzo, plugin non toccati.
