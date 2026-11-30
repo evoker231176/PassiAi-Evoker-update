@@ -1,2 +1,2 @@
-3.214.0
-Nuovo interruttore "Ritardo minimo sul 7.1" (Windows, accanto a LEQ di Windows sul 7.1): vale per 7.1, SPARTA 7.1 e HeSuVi, circa 25 ms di ritardo in meno. Spento di base; se l audio salta, spegnilo.
+3.215.0
+Diagnostica piu completa: nel log ora c e il nome del profilo e, ogni 2 secondi, una riga STADI con il volume dopo i tuoi plugin, dopo i pezzi nostri, dopo EQ cuffie, prima del soft-clip, l alzata della IA e quanto lavora il limitatore dell EQ. Serve a capire dove viene schiacciato il suono. Il suono non cambia.
