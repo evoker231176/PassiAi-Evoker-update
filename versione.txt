@@ -1,3 +1,3 @@
-3.203.0
-Tolto il limitatore che faceva "va e viene", silenzio pulito, log sensato.
-Su ogni picco del renderer un limitatore abbassava TUTTA l'uscita per circa 80 ms: era questo a creare i cali e il pompaggio. Ora i picchi li arrotonda solo il soft-clip morbido, campione per campione. Quando il gioco tace l'uscita va a silenzio pulito (niente code a -300 dB) e il log non mostra piu' valori assurdi. Il livello ingresso a -99 nei log era il gioco che non mandava audio (menu/caricamenti), non un difetto. Nessun rimbalzo, plugin non toccati.
+3.204.0
+Trovato il vero colpevole: l'esaltatore "Passi forti" con un limitatore rotto.
+L'esaltatore dei passi (StepEnh), chiamato in uscita, aveva un limitatore che su OGNI picco abbassava di colpo TUTTA l'uscita e rientrava lentissimo: ecco "volume basso + va e viene + scoppi". Ora i picchi li arrotonda solo il soft-clip morbido. In piu' Solo IA non eredita piu' quell'esaltatore dalla 16 SPARTA (ha la sua IA). Nessun rimbalzo, plugin non toccati.
