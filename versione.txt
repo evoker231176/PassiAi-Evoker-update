@@ -1,2 +1,2 @@
-3.230.0
-Dark 16: nuovo interruttore Texture sui passi (IA), spento di base, nella scheda Plugin. Quando la IA sente un passo nemico alza la banda 1-10 kHz (erba, ferro, cemento, ghiaia) solo in quell istante, per capire meglio su cosa camminano e dove sono. I tuoi passi no. Forza regolabile da +2 a +9 dB (base +6). Con l interruttore spento non cambia niente.
+3.231.0
+Dark 16: nuovo interruttore Direzione Pro, spento di base, nella scheda Plugin. Aggiunge il nostro Dark Spatial alla catena (dopo la testa, prima del Peak Guard): destra e sinistra piu netti sopra 1.5 kHz, quasi niente spazio (niente eco). Con l interruttore spento non cambia niente.
