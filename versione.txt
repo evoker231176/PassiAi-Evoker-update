@@ -1,2 +1,2 @@
-3.232.0
-Dark 16: tolto l interruttore Direzione Pro (allargava anche ambiente e riverbero e confondeva la direzione). Il Dark 16 resta come con l interruttore spento.
+3.233.0
+Dark 16: nuovo interruttore Posizione precisa (renderer nuovo), spento di base, nella scheda Plugin. E il renderer B che hai ascoltato: ogni suono viene messo nel suo punto preciso (836 direzioni invece di 16 casse). Aggiunge circa 21 ms di ritardo. Spento = renderer di prima, tutto come adesso.
