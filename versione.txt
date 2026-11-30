@@ -1,2 +1,2 @@
-3.221.0
-Dark 16: tolto l alza-passi nascosto ereditato dalla 16 SPARTA (Passi forti a +10 dB): era lui a far andare il volume su e giu. I passi nel Dark 16 li fanno Ninja, Dark Step ed Exciter del preset. La 16 SPARTA tiene il suo Passi forti. Nel log si vede passi-forti-16SPARTA=spento (Dark 16).
+3.222.0
+Dark 16: lo slider Attenua i miei spari/passi ora abbassa SOLO il canale Centro vero del gioco, prima della catena, come su Solo IA. Nessun altro canale toccato e il volume generale non scende piu. Nel log: slider-centro.
