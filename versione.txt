@@ -1,3 +1,3 @@
-3.207.0
-Solo IA: il volume all'avvio e' gia' quello dello slider.
-All'avvio dell'audio veniva caricata anche la configurazione della 16 SPARTA, che lasciava il suo tetto a -38 dB: per questo il 17 per cento suonava basso finche' non muovevi lo slider. Ora, se e' acceso Solo IA, subito dopo vengono rimessi i valori veri di Solo IA (volume, tetto, passi, attenua). Nessun rimbalzo, plugin non toccati.
+3.208.0
+7.1: anche il limitatore della catena 7.1 ora e' morbido.
+Aveva lo stesso difetto degli altri: scendeva di colpo e poi tagliava duro, e sui picchi poteva fare click o scoppi. Ora scende in circa 1 ms e i picchi li arrotonda un soft-clip morbido. Plugin non toccati, nessun rimbalzo.
