@@ -1,2 +1,2 @@
-3.218.0
-Dark 16: nuovo preset Mod Passi Max Texture (nella lista dei config del Dark 16). Passi al massimo: Dark Ninja al massimo, EQ Passi Max con tonfo 150-350 Hz e texture 1.5-5 kHz spinti, Dark Step sugli attacchi dei passi anche lontani, Dark Exciter sul 2-4 kHz. Spari e bombardamenti restano giu con Dark Shots pieno e Peak Guard. Gli altri preset non cambiano.
+3.219.0
+Dark 16, preset Mod Passi Max Texture rifatto: EQ con tutte le texture da 1 a 10 kHz (cemento, erba, ferro, scale, funi, ricariche) piu il tonfo dei passi, sub-bassi dei boati tagliati. Niente scoppi: la catena non va piu oltre 0 dB (preamp da +3 a 0, il volume viene recuperato dopo, pulito). Niente su e giu: Ninja dal 100 al 80. Nel log ora c e il nome del preset e quante volte la catena supera 0 dB.
