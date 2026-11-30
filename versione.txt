@@ -1,2 +1,2 @@
-3.225.0
-Dark 16: tolta la modifica della 3.224 (Centro fuori dalla catena) perche peggiorava il suono e non abbassava i tuoi passi. Il Dark 16 torna come nella 3.223.
+3.226.0
+Dark 16: lo slider Attenua i miei spari/passi ora fa esattamente come su Solo IA: prima della catena abbassa il canale Centro e la parte uguale tra Sinistro e Destro davanti, dove il gioco mette i tuoi passi. Laterali, dietro e alti non si toccano. Tolto il ducking della 3.223.
