@@ -1,2 +1,2 @@
-3.231.0
-Dark 16: nuovo interruttore Direzione Pro, spento di base, nella scheda Plugin. Aggiunge il nostro Dark Spatial alla catena (dopo la testa, prima del Peak Guard): destra e sinistra piu netti sopra 1.5 kHz, quasi niente spazio (niente eco). Con l interruttore spento non cambia niente.
+3.232.0
+Dark 16: tolto l interruttore Direzione Pro (allargava anche ambiente e riverbero e confondeva la direzione). Il Dark 16 resta come con l interruttore spento.
