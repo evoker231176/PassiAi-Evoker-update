@@ -1,2 +1,2 @@
-3.224.0
-Dark 16: lo slider Attenua i miei spari/passi ora toglie il canale Centro (dove il gioco mette i tuoi spari e passi) dalla catena, cosi Ninja e compressori non lo possono piu rialzare. Il Centro lo rimetto io in cuffia con la stessa impronta del renderer, abbassato: -6 dB appena muovi lo slider, fino a -24 dB al 100. Con lo slider a 0 non cambia niente. Solo IA e i tuoi plugin non sono toccati.
+3.225.0
+Dark 16: tolta la modifica della 3.224 (Centro fuori dalla catena) perche peggiorava il suono e non abbassava i tuoi passi. Il Dark 16 torna come nella 3.223.
