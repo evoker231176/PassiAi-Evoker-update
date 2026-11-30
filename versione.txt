@@ -1,2 +1,2 @@
-3.215.0
-Diagnostica piu completa: nel log ora c e il nome del profilo e, ogni 2 secondi, una riga STADI con il volume dopo i tuoi plugin, dopo i pezzi nostri, dopo EQ cuffie, prima del soft-clip, l alzata della IA e quanto lavora il limitatore dell EQ. Serve a capire dove viene schiacciato il suono. Il suono non cambia.
+3.216.0
+Nel log diagnostica, sotto la riga STADI, c e una riga IA: quanta parte del tempo la IA alza i passi, quanta abbassa il resto o i botti, di quanto al massimo, e se Ducking e Spari IA sono accesi, con spari riconosciuti e passi contati. Il suono non cambia.
