@@ -1,2 +1,2 @@
-3.235.0
-Dark 16, spia dei tuoi passi: dopo la catena abbassa al massimo -6 dB invece di -24, cosi quando cammini i nemici davanti a te non vengono piu schiacciati. Prima della catena i tuoi passi restano abbassati come prima.
+3.236.0
+Dark 16: nuovo interruttore Suoni dei nemici (porte, ricariche, zipline, paracadute), spento di base, nella scheda Plugin. Alza un po (max +4 dB) i suoni meccanici a scatti tra 1 e 8 kHz, solo se medi o deboli: spari ed esplosioni esclusi, i tuoi suoni esclusi, il fondo continuo non sale. Spento = come prima.
