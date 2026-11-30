@@ -1,3 +1,2 @@
-3.213.0
-7.1: dinamica piu' naturale e suono piu' secco.
-L'anti-assordamento ora interviene solo sopra -1 dB e rilascia piu' in fretta (150 ms), cosi' schiaccia meno i colpi forti. L'Evoker Spatial sul 7.1 ha la riflessione dimezzata e piu' corta (7 ms invece di 14): meno eco nel downmix. Il log ora dice quante volte l'anti-assordamento abbassa il suono e di quanto. Plugin non toccati, nessun rimbalzo.
+3.214.0
+Nuovo interruttore "Ritardo minimo sul 7.1" (Windows, accanto a LEQ di Windows sul 7.1): vale per 7.1, SPARTA 7.1 e HeSuVi, circa 25 ms di ritardo in meno. Spento di base; se l audio salta, spegnilo.
