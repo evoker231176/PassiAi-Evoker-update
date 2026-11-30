@@ -1,3 +1,3 @@
-3.200.0
-Diagnostica: ora il file si salva davvero e non resta mai vuoto.
-Il log va in C:\ProgramData\PassiAI\diagnostica.txt (cartella sempre scrivibile) e scrive una riga ogni 2 secondi anche se e' tutto a zero. In Impostazioni di Windows trovi due pulsanti: "Apri il file diagnostica" e "Apri la cartella". Fai una prova finche' senti i tagli/scoppi, poi mandami quel file.
+3.201.0
+Diagnostica piu' precisa: ora vediamo DOVE muore il segnale.
+Il buffer risultava sano (underrun/drop/errori a zero): il problema e' nel segnale. Aggiunti al log il LIVELLO di ingresso e di uscita (dB) e un contatore dei blocchi che il cavo dichiara SILENZIOSI (gioco che non arriva al cavo = volume assente/interruzioni). Tolta la falsa "ingresso-saltato=1" di avvio (era normale). Rifai la prova e mandami il nuovo diagnostica.txt: se il livello ingresso e' basso il problema e' il cavo/instradamento, se e' alto ma l'uscita e' bassa e' la catena. Nessun rimbalzo, plugin non toccati.
