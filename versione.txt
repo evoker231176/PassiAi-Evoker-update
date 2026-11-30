@@ -1,3 +1,3 @@
-3.211.0
-7.1 Pro: meno ritardo.
-Spento (una volta sola) il "Margine anti-gracchio" del 7.1 Pro: ora gli anti-picco morbidi fanno gia' quel lavoro, quindi il margine serviva solo a ritardare di circa 20 ms. Se senti gracchio puoi riaccenderlo dal suo interruttore nella pagina 7.1 Pro. Plugin non toccati, nessun rimbalzo.
+3.212.0
+7.1, 7.1 Pro, HeSuVi: ritardo circa 10 ms in meno.
+La riserva del buffer sulla famiglia 7.1 passa da 40 a 30 ms: nelle ultime partite non e' mai andata vicina al vuoto. I 16 canali (Solo IA, Dark 16, ATK) restano a 40 ms. Plugin non toccati, nessun rimbalzo.
