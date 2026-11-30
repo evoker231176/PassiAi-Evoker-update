@@ -1,2 +1,2 @@
-3.233.0
-Dark 16: nuovo interruttore Posizione precisa (renderer nuovo), spento di base, nella scheda Plugin. E il renderer B che hai ascoltato: ogni suono viene messo nel suo punto preciso (836 direzioni invece di 16 casse). Aggiunge circa 21 ms di ritardo. Spento = renderer di prima, tutto come adesso.
+3.234.0
+Dark 16, preset Mod Passi Max Texture: texture piu chiare e meno confusione. Compressore della catena a 0 (schiacciava i dettagli), Ninja dal 80 al 60 (alzava anche il fondo), Ambience al 39 (valore normale). Provato sulla tua registrazione: dettagli delle texture sul fondo da +6.5 a +8.4 dB, passi sopra il fondo da +0.6 a +1.5 dB, nessun picco in piu. Gli altri preset non cambiano.
