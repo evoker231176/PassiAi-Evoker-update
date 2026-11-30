@@ -1,2 +1,2 @@
-3.226.0
-Dark 16: lo slider Attenua i miei spari/passi ora fa esattamente come su Solo IA: prima della catena abbassa il canale Centro e la parte uguale tra Sinistro e Destro davanti, dove il gioco mette i tuoi passi. Laterali, dietro e alti non si toccano. Tolto il ducking della 3.223.
+3.227.0
+Dark 16: nuova spia dei tuoi passi. Il gioco mette i tuoi suoni identici a sinistra e destra, senza direzione: solo in quei momenti lo slider Attenua i miei spari/passi li abbassa (fino a -24 dB), prima e dopo il Ninja. I suoni con una direzione (i nemici) non vengono toccati e il Ninja continua ad alzarli. Tolto il taglio della 3.226. Nel log: spia-miei-passi.
