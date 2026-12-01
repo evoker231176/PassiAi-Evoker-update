@@ -1,2 +1,2 @@
-3.248.0
-Dark 16: nuovo pannello Rilevatore passi (IA) nella scheda Plugin, al posto di Texture sui passi. 6 regolazioni da 0 a 10: Sensibilita, Ignora i miei suoni, Nitidezza (texture), Corpo del passo (fino a +6 dB), Abbassa il resto (fino a -6 dB sul fondo 60-1000 Hz), Durata. Quando la IA sente un passo nemico lo fa uscire dal fondo. Tetto finale -1 dB con anticipo di 1 ms contro gli scoppi. Valori di partenza moderati.
+3.249.0
+Dark 16: nuovo preset Mod Stile Insured, ispirato a Insured Audio 1.3.40. EQ calcolata per le Zero 2 con la forma 1-4 kHz del loro video (passi piu staccati) e acuti estesi; Ninja 90; quando lo scegli imposta Attenua i miei spari/passi al 100 e il Rilevatore passi con Nitidezza 10 e Corpo alto. Gli altri preset non cambiano.
