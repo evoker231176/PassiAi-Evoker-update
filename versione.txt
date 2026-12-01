@@ -1,2 +1,4 @@
-3.249.0
-Dark 16: nuovo preset Mod Stile Insured, ispirato a Insured Audio 1.3.40. EQ calcolata per le Zero 2 con la forma 1-4 kHz del loro video (passi piu staccati) e acuti estesi; Ninja 90; quando lo scegli imposta Attenua i miei spari/passi al 100 e il Rilevatore passi con Nitidezza 10 e Corpo alto. Gli altri preset non cambiano.
+3.250.0
+IA dei passi nuova (v3), riaddestrata con le tue 11 partite registrate (circa 2 ore) e tutte le tue librerie (288 suoni: passi, corsa, spari, esplosioni, porte, vetro, ambiente).
+Provata su 2 partite che la IA non aveva mai visto: prende piu passi (circa 66 su 100 invece di 55) e si accende molto meno sugli spari e sulle esplosioni (circa 2 volte su 100 invece di 6).
+Gia tarata: con il Rilevatore passi alle stesse regolazioni si accende piu o meno quanto prima. Non cambia niente altro: preset, profili e regolazioni restano uguali.
