@@ -1,2 +1,2 @@
-3.240.0
-Dark 16, direzione: tolto l abbassamento del centro dopo la catena a ogni tuo passo (faceva ballare le direzioni mentre cammini). Posizione precisa accesa (ogni suono nel suo punto, si puo spegnere nella scheda Plugin). Tetto -1 dB contro i picchi resta.
+3.241.0
+Dark 16 rimesso stabile: abbassa-cielo spento (scattava di continuo: va e viene), tolto il +4 dB su tutto il passo (mandava oltre il massimo: scoppi), texture sui passi di nuovo +6 dB, tetto -1 dB che reagisce subito (nessun colpo oltre), Posizione precisa spenta (direzioni piu chiare col renderer di prima, si puo riaccendere). Restano Suoni dei nemici e la spia dei tuoi passi.
