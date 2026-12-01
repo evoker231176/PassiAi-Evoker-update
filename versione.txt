@@ -1,2 +1,2 @@
-3.238.0
-Dark 16: rimesso l interruttore Suoni dei nemici (porte, ricariche, zipline, paracadute) com era nella 3.236. Se l avevi acceso, resta acceso.
+3.239.0
+Dark 16: passi nemici piu forti (+4 dB su tutto il passo quando la IA sente un passo nemico) e texture sui passi da +6 a +8 dB. Nuovo Abbassa killstreak sopra la testa (acceso): elicotteri e bombardamenti sopra di te -10 dB, i passi restano. Slider Ambience non piu invertito (piu a destra = ambiente piu basso). Tetto morbido a -1 dB dopo la catena e dopo i pezzi nostri: niente picchi oltre. Suoni dei nemici resta com era.
