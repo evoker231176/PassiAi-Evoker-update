@@ -1,4 +1,6 @@
-3.252.0
-Dark 16: resta SOLO il preset Mod Calcolato Lontani, come hai chiesto. Gli altri config del Dark 16 sono tolti (anche dal PC, una volta sola).
-Mod Calcolato Lontani non e' stato toccato: stesse regolazioni di prima. Se avevi scelto un altro preset, l'app passa da sola a Mod Calcolato Lontani.
-Gli altri profili (ATK, 7.1, 7.1 Pro, HeSuVi, Solo IA, 16 SPARTA) non cambiano. La IA dei passi resta quella della 3.251.
+3.253.0
+Preset nuovo nel Dark 16: Mod Calcolato Lontani Plus. Mod Calcolato Lontani resta identico.
+Il Plus e' una copia esatta del tuo con 2 cose in piu, provate in simulazione su una tua partita vera:
+1) Nitidezza a transiente: alza solo il passo che esce dal fondo, non il fruscio. Il fruscio che va su e giu si dimezza (alzato oltre 3 dB per il 16 per cento del tempo invece del 33). Passi lontani un filo piu chiari (+0,5 dB), passi normali uguali.
+2) Passi da dietro: i canali posteriori sono un po' piu alti (+1,5 dB e +1 dB sopra 2,5 kHz). Un passo alle spalle arriva forte come uno davanti, ma resta piu scuro, cosi capisci che e dietro.
+Il tetto contro gli scoppi resta uguale. Nel Plus partono gli stessi volume, Ninja e Ambience che hai sul tuo preset.
