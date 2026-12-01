@@ -1,2 +1,2 @@
-3.246.0
-Dark 16: 2 preset nuovi in I tuoi config, provati in simulazione sulle tue registrazioni. Mod Texture Zero 2: per capire su cosa camminano (texture sul fondo +7.3 dB invece di +6.3). Mod Passi Lontani Zero 2: per sentire chi e lontano (tonfo lontano +1.1 dB invece di +0.7, meno salti). Gli altri preset non cambiano.
+3.247.0
+Dark 16: 2 preset nuovi con EQ CALCOLATA (Mod Calcolato Vicini Texture e Mod Calcolato Lontani). L EQ e ottimizzata confrontando lo spettro dei passi con il fondo delle tue partite, pesata con la sensibilita dell orecchio e corretta per le 7Hz Zero 2, a volume del fondo invariato: giu 60-600 Hz dove sta il fondo del gioco, su 1.5-8 kHz dove il passo esce. Gli altri preset non cambiano.
