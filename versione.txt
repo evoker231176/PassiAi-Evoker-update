@@ -1,2 +1,2 @@
-3.239.0
-Dark 16: passi nemici piu forti (+4 dB su tutto il passo quando la IA sente un passo nemico) e texture sui passi da +6 a +8 dB. Nuovo Abbassa killstreak sopra la testa (acceso): elicotteri e bombardamenti sopra di te -10 dB, i passi restano. Slider Ambience non piu invertito (piu a destra = ambiente piu basso). Tetto morbido a -1 dB dopo la catena e dopo i pezzi nostri: niente picchi oltre. Suoni dei nemici resta com era.
+3.240.0
+Dark 16, direzione: tolto l abbassamento del centro dopo la catena a ogni tuo passo (faceva ballare le direzioni mentre cammini). Posizione precisa accesa (ogni suono nel suo punto, si puo spegnere nella scheda Plugin). Tetto -1 dB contro i picchi resta.
