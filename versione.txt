@@ -1,6 +1,4 @@
-3.253.0
-Preset nuovo nel Dark 16: Mod Calcolato Lontani Plus. Mod Calcolato Lontani resta identico.
-Il Plus e' una copia esatta del tuo con 2 cose in piu, provate in simulazione su una tua partita vera:
-1) Nitidezza a transiente: alza solo il passo che esce dal fondo, non il fruscio. Il fruscio che va su e giu si dimezza (alzato oltre 3 dB per il 16 per cento del tempo invece del 33). Passi lontani un filo piu chiari (+0,5 dB), passi normali uguali.
-2) Passi da dietro: i canali posteriori sono un po' piu alti (+1,5 dB e +1 dB sopra 2,5 kHz). Un passo alle spalle arriva forte come uno davanti, ma resta piu scuro, cosi capisci che e dietro.
-Il tetto contro gli scoppi resta uguale. Nel Plus partono gli stessi volume, Ninja e Ambience che hai sul tuo preset.
+3.254.0
+Tornata la IA dei passi di prima (quella della 3.249).
+Mod Calcolato Lontani suona di nuovo come nella 3.249: dalla 3.250 l'unica cosa cambiata nel suo suono era la IA nuova, che accendeva il Rilevatore passi anche su rumori diversi e li alzava.
+Preset, regolazioni e il preset Plus restano come sono.
