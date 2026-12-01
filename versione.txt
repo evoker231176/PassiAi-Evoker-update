@@ -1,2 +1,2 @@
-3.241.0
-Dark 16 rimesso stabile: abbassa-cielo spento (scattava di continuo: va e viene), tolto il +4 dB su tutto il passo (mandava oltre il massimo: scoppi), texture sui passi di nuovo +6 dB, tetto -1 dB che reagisce subito (nessun colpo oltre), Posizione precisa spenta (direzioni piu chiare col renderer di prima, si puo riaccendere). Restano Suoni dei nemici e la spia dei tuoi passi.
+3.242.0
+Dark 16 spinto: tuoi spari e passi piu bassi (-30 dB prima della catena, senza toccare le direzioni dei nemici); passi nemici +6 dB e texture +8 dB quando la IA sente un passo nemico; Suoni dei nemici fino a +8 dB con tetto suo (forti ma mai assordanti); abbassa-killstreak riacceso ma molto piu severo (solo canali alti molto forti e dominanti per piu di 1 secondo); tetto -1 dB spostato in fondo (dopo EQ cuffie e volume): lavora solo sui picchi veri e non pompa. Posizione precisa resta spenta.
