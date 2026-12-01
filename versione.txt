@@ -1,2 +1,2 @@
-3.244.0
-Dark 16 riportato come nella 3.230: tolte tutte le aggiunte successive (spinte sui passi, abbassa-killstreak, suoni dei nemici, tetto, posizione precisa, direzione pro, modifiche al preset). Resta solo Texture sui passi (IA) a +6 dB. Il preset Mod Passi Max Texture torna con Ninja 80 e Ambience 58.
+3.245.0
+Riportata esattamente alla 3.230, quando e stata aggiunta Texture sui passi: stesso codice, tolto anche il renderer Posizione precisa dal pacchetto. Le uniche differenze sono il numero di versione e il ripristino una tantum degli slider del preset (Ninja 80, Ambience 58, texture +6).
