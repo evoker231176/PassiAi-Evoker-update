@@ -1,5 +1,4 @@
-3.251.0
-Sistemato il fruscio a pompaggio della 3.250.
-La IA dei passi v3 si accendeva troppo spesso (nel Dark 16 il Rilevatore passi restava acceso circa 21 volte su 100 invece di 16) e faceva salire e scendere il fruscio di fondo.
-Ora e' ritarata: a ogni Sensibilita' si accende esattamente quanto la IA di prima. Resta il vantaggio della v3: quando si accende e' piu spesso su un passo vero e molto meno sugli spari e sulle esplosioni.
-Non cambia niente altro: preset, profili e regolazioni restano uguali.
+3.252.0
+Dark 16: resta SOLO il preset Mod Calcolato Lontani, come hai chiesto. Gli altri config del Dark 16 sono tolti (anche dal PC, una volta sola).
+Mod Calcolato Lontani non e' stato toccato: stesse regolazioni di prima. Se avevi scelto un altro preset, l'app passa da sola a Mod Calcolato Lontani.
+Gli altri profili (ATK, 7.1, 7.1 Pro, HeSuVi, Solo IA, 16 SPARTA) non cambiano. La IA dei passi resta quella della 3.251.
