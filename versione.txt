@@ -1,4 +1,5 @@
-3.250.0
-IA dei passi nuova (v3), riaddestrata con le tue 11 partite registrate (circa 2 ore) e tutte le tue librerie (288 suoni: passi, corsa, spari, esplosioni, porte, vetro, ambiente).
-Provata su 2 partite che la IA non aveva mai visto: prende piu passi (circa 66 su 100 invece di 55) e si accende molto meno sugli spari e sulle esplosioni (circa 2 volte su 100 invece di 6).
-Gia tarata: con il Rilevatore passi alle stesse regolazioni si accende piu o meno quanto prima. Non cambia niente altro: preset, profili e regolazioni restano uguali.
+3.251.0
+Sistemato il fruscio a pompaggio della 3.250.
+La IA dei passi v3 si accendeva troppo spesso (nel Dark 16 il Rilevatore passi restava acceso circa 21 volte su 100 invece di 16) e faceva salire e scendere il fruscio di fondo.
+Ora e' ritarata: a ogni Sensibilita' si accende esattamente quanto la IA di prima. Resta il vantaggio della v3: quando si accende e' piu spesso su un passo vero e molto meno sugli spari e sulle esplosioni.
+Non cambia niente altro: preset, profili e regolazioni restano uguali.
