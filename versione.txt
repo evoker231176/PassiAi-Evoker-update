@@ -1,4 +1,7 @@
-3.254.0
-Tornata la IA dei passi di prima (quella della 3.249).
-Mod Calcolato Lontani suona di nuovo come nella 3.249: dalla 3.250 l'unica cosa cambiata nel suo suono era la IA nuova, che accendeva il Rilevatore passi anche su rumori diversi e li alzava.
-Preset, regolazioni e il preset Plus restano come sono.
+3.255.0
+Tolto il preset Plus. Al suo posto: Mod Calcolato Lontani 2. Il tuo Mod Calcolato Lontani resta identico.
+Il Lontani 2 e' una copia esatta del tuo (stessi settaggi) con:
+1) 40 campane nuove calcolate sulla tua partita vera (passi segnati con F8, i lontani pesano il doppio, udito, correzione Zero 2, spunto Insured: 1,2-1,6 kHz fermo). Stesse frequenze e stessa Q 2.
+2) Passi da dietro piu forti (+1,5 dB, +1 dB sopra 2,5 kHz): arrivano forti come quelli davanti.
+3) Nitidezza solo sul passo e non sul fruscio, ma con il Corpo pieno come nel tuo preset (il Plus era sottile per questo).
+Stesso volume del tuo preset. In simulazione: passi lontani +2 dB, fruscio su e giu circa un terzo in meno, tetto uguale.
