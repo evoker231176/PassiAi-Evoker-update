@@ -1,2 +1,2 @@
-3.245.0
-Riportata esattamente alla 3.230, quando e stata aggiunta Texture sui passi: stesso codice, tolto anche il renderer Posizione precisa dal pacchetto. Le uniche differenze sono il numero di versione e il ripristino una tantum degli slider del preset (Ninja 80, Ambience 58, texture +6).
+3.246.0
+Dark 16: 2 preset nuovi in I tuoi config, provati in simulazione sulle tue registrazioni. Mod Texture Zero 2: per capire su cosa camminano (texture sul fondo +7.3 dB invece di +6.3). Mod Passi Lontani Zero 2: per sentire chi e lontano (tonfo lontano +1.1 dB invece di +0.7, meno salti). Gli altri preset non cambiano.
