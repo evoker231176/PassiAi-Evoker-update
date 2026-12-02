@@ -1,6 +1,10 @@
-3.262.0
-Mod Calcolato Lontani 3: i passi nemici tornano.
-- Il corpo del passo (150-950 Hz, dove c'e' il tonfo e il passo lontano) e' di nuovo come nel tuo Mod Calcolato Lontani. Resta tagliato solo sotto i 150 Hz (rimbombo): asciutto ma con il passo pieno.
-- Il davanti abbassato solo di 1 dB invece di 2,5: i nemici davanti si sentono di nuovo.
-- Volume del preset rimesso come il tuo Mod Calcolato Lontani.
-Mod Calcolato Lontani e Lontani 2 restano come sono.
+3.263.0
+Nuovo preset nel Dark 16: Mod Easy Tune (stile Insured Audio 1.3.40).
+Preset pulito: solo la testa (direzione) + il pannello Easy Tune + il tetto. Niente Ninja, Dark Step, Exciter, compressore, Ambience.
+Pannello (Dark 16, scheda Plugin, quando scegli Mod Easy Tune):
+- EASY TUNE: Footstep Focus, Step Clarity, My Weapon Tame, Explosion Tame, Game Tame, Night Cap. Loot Box, Hit Marker e Distant Gunshot in arrivo (serve la IA).
+- SESSION: Max Focus, Even Loudness, Expanded High, Enhanced. Adaptive Balance in arrivo.
+- DETECTION: Sensitivity, Listen Low, Listen High, Gunfire Ignore, Clarity Weight, Suppression Depth.
+Valori di base come nel video di Insured (Footstep Focus 10, Step Clarity 10, My Weapon Tame 10, Expanded High e Enhanced accesi, Sensitivity 0,8, Listen 189-2200 Hz, Clarity Weight 0,4, Suppression Depth 0,9).
+La IA dei passi e' quella della 3.249. Gli altri preset non cambiano.
+Nella diagnostica ora ci sono anche tutte le regolazioni del Dark 16 e dell'Easy Tune.
