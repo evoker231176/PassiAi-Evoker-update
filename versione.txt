@@ -1,4 +1,5 @@
-3.285.0
-- Volume dei preset Easy Tune: -5/-6 abbassano di nuovo davvero, anche i suoni forti (spari, esplosioni).
-- Quando abbassi il volume, scende della stessa quantita' anche il tetto: tutto il suono si abbassa uguale.
-- A 0 dB o piu' su: identico a prima. Il suono e i preset non cambiano.
+3.286.0
+- Mod Easy Tune Texture (timbro radiolina): la spinta sui passi (Step Clarity, texture, corpo) non gonfia piu' spari e botti.
+- Sui suoni forti la spinta si spegne da sola; sui passi resta come prima.
+- Provato sulla tua partita: sui passi resta il 99% della spinta, sui colpi piu' forti solo il 4%.
+- Gli altri preset (Mod Easy Tune, Mod Calcolato Lontani, Dark Texture...) non cambiano.
