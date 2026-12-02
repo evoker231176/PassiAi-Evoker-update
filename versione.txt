@@ -1,4 +1,6 @@
-3.278.0
-Registratore: tasti nuovi per insegnare alla IA altri suoni.
-Mentre registri una partita: F6 = cassa (loot box), F9 = hit marker, F4 = sparo lontano (oltre a F8 passo, F7 passo non sentito, F5 errore).
-Il conteggio dei segni si vede sotto REC. Il suono e i preset non cambiano.
+3.279.0
+Prima versione della IA degli SPARI LONTANI (dai tuoi segni F4).
+Nel pannello di Mod Easy Tune e Mod Easy Tune Texture, Distant Gunshot Tame ora funziona: quando la IA riconosce uno sparo lontano lo abbassa (fino a -10 dB). Mai durante un passo.
+Di base e' a 0 (spento): alzalo tu per provarlo.
+E' allenata su una sola partita: con piu registrazioni con F4 migliora.
+La IA dei passi non e' cambiata. Gli altri preset non cambiano.
