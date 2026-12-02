@@ -1,7 +1,4 @@
-3.270.0
-Mod Easy Tune: i tuoi spari ora li abbassa SOLO Dark Shots (lo stesso di Mod Calcolato Lontani).
-Tolti il mio rilevatore di spari, la spia e la parte profonda: un sistema solo.
-- My Weapon Tame: quanto Dark Shots abbassa gli spari (a 10 come in Mod Calcolato Lontani, a 0 spento).
-- Gunfire Ignore: quanto dura l'abbassamento dopo uno sparo (da 60 a 360 ms) e blocca la IA dei passi sugli spari.
-- Suppression Depth: quanto forte deve essere un suono per essere preso come sparo.
-Quando muovi una di queste tre manopole l'audio si ferma un istante (il plugin si ricarica). Gli altri preset non cambiano.
+3.271.0
+Mod Easy Tune: i tuoi passi tornano bassi.
+Nuova manopola My Steps Tame (di base 10): abbassa i tuoi passi (il tac dello sprint) con la spia, come prima della 3.270.
+I tuoi spari restano solo su Dark Shots (My Weapon Tame, Gunfire Ignore, Suppression Depth). Gli altri preset non cambiano.
