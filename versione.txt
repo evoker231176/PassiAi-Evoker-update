@@ -1,5 +1,4 @@
-3.276.0
-Tolti dal Dark 16 la "Catena interna" e "Solo IA".
-- Catena interna: non c'e' piu il tasto. Se non hai un preset scelto, parte Mod Calcolato Lontani.
-- Solo IA: non compare piu tra le schede e nella Panoramica.
+3.277.0
+Solo IA torna tra le schede e nella Panoramica, come prima.
+Nella lista dei preset del Dark 16 invece "Solo IA" non compare piu (e la "Catena interna" resta tolta).
 I preset non cambiano.
