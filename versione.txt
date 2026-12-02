@@ -1,5 +1,5 @@
-3.260.0
-Mod Calcolato Lontani 3: tolto il pompaggio.
-Nella 3.259 alzavo i canali di lato, sopra e dietro: il volume totale saliva e il limitatore dei picchi e il tetto lavoravano di piu, e il suono pompava.
-Ora faccio il contrario: abbasso il davanti (dove ci sono i tuoi spari e i tuoi passi) di 2,5 dB. La differenza tra davanti e le altre direzioni resta uguale, ma il volume totale e' piu basso e non pompa. Dietro resta un filo piu forte e piu nitido.
+3.261.0
+Mod Calcolato Lontani 3:
+- Niente pompaggio: invece di alzare lati, sopra e dietro, abbasso il davanti (dove ci sono i tuoi spari e i tuoi passi) di 2,5 dB. Dietro resta un filo piu forte e piu nitido.
+- Timbro ancora piu asciutto, nitido e scavato: medio-bassi 150-450 Hz piu giu (-6,5 dB), rimbombi sotto 80 Hz piu tagliati, 3,7-5 kHz un filo piu su. La botta del passo 1-2,7 kHz resta uguale.
 Mod Calcolato Lontani e Lontani 2 restano come sono.
