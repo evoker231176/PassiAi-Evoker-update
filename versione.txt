@@ -1,2 +1,5 @@
-3.287.0
-- Tolta la modifica della 3.286: i passi si sentivano a stento. Il suono torna esattamente come la 3.285.
+3.288.0
+- Tolto il tetto che scendeva col volume (3.285): schiacciava il suono il 60% del tempo e i passi si sentivano a stento.
+- Mod Easy Tune Texture: -6 dB interni fissi, cosi' lo slider a -5/-6 abbassa come volevi e il tetto resta quasi fermo.
+- Il tuo slider di Mod Easy Tune Texture e' stato spostato di +6 una volta sola (es. -11 diventa -5): il volume che senti resta lo stesso.
+- Gli altri preset non cambiano.
