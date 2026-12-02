@@ -1,3 +1,4 @@
-3.282.0
-- Torna tutto ESATTAMENTE come la 3.280 (stesso suono, stesso volume).
-- Tolta la modifica del volume della 3.281: cambiava il suono e, con lo slider al minimo, toglieva l'audio.
+3.283.0
+- Dark 16: lo slider del Volume finale adesso scende fino a -40 dB (prima si fermava a -12).
+- Tutto a sinistra = MUTO (silenzio).
+- I volumi salvati restano uguali: il suono non cambia finche' non muovi lo slider. Nient'altro toccato.
