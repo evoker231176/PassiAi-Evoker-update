@@ -1,5 +1,2 @@
-3.286.0
-- Mod Easy Tune Texture (timbro radiolina): la spinta sui passi (Step Clarity, texture, corpo) non gonfia piu' spari e botti.
-- Sui suoni forti la spinta si spegne da sola; sui passi resta come prima.
-- Provato sulla tua partita: sui passi resta il 99% della spinta, sui colpi piu' forti solo il 4%.
-- Gli altri preset (Mod Easy Tune, Mod Calcolato Lontani, Dark Texture...) non cambiano.
+3.287.0
+- Tolta la modifica della 3.286: i passi si sentivano a stento. Il suono torna esattamente come la 3.285.
