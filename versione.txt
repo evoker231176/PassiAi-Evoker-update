@@ -1,7 +1,5 @@
-3.280.0
-- Spari lontani: nuova IA SEPARATA, che riconosce solo gli spari lontani. La IA dei passi resta quella di prima, identica.
-- Distant Gunshot Tame (solo nei preset Easy Tune) abbassa SOLO il rimbombo basso degli spari lontani, sotto 100 Hz.
-- La zona dei passi non viene toccata: sopra 200 Hz cambia meno di mezzo dB, sopra 300 Hz niente.
-- In piu': se la IA dei passi sente anche solo un possibile passo, la IA degli spari sta ferma.
-- Slider messo a 10 (consigliato). Mod Calcolato Lontani e gli altri preset non cambiano.
-- Puoi allenare la IA degli spari con le tue registrazioni (tasto F4) usando l'Allenatore v5.
+3.281.0
+- Volume finale: adesso funziona davvero sui preset Easy Tune (Mod Easy Tune e Mod Easy Tune Texture).
+- Prima il volume veniva messo in mezzo alla catena, poi il livellatore e il tetto lo "mangiavano" e non sentivi differenza.
+- Ora il Volume finale si applica DOPO il livellatore e il tetto: se abbassi, abbassa; se alzi, alza.
+- Tocca SOLO i due preset Easy Tune. Mod Calcolato Lontani, Dark Texture, Radio e gli altri restano identici.
