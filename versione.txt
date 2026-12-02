@@ -1,5 +1,4 @@
-3.257.0
-Mod Calcolato Lontani 2 corretto: i passi vicini si sentivano piano.
-La Nitidezza torna come nel tuo Mod Calcolato Lontani (alza tutta la banda del passo): i passi vicini tornano forti.
-Timbro piu asciutto: 250-500 Hz come nel tuo preset (niente fango), sotto 100 Hz piu tagliato, 4-6 kHz un po' giu (meno aspro). Restano i passi da dietro piu forti.
-Mod Calcolato Lontani non e' stato toccato.
+3.258.0
+Nuovo preset nel Dark 16: Mod Calcolato Lontani 3.
+E' uguale a Mod Calcolato Lontani 2, ma i passi da dietro sono alzati sui canali dietro dell'ordine di Windows (5 e 6), non piu su 7 e 8 (che in Windows sono i lati).
+Mod Calcolato Lontani e Mod Calcolato Lontani 2 restano come sono.
