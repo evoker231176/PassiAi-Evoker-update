@@ -1,4 +1,4 @@
-3.277.0
-Solo IA torna tra le schede e nella Panoramica, come prima.
-Nella lista dei preset del Dark 16 invece "Solo IA" non compare piu (e la "Catena interna" resta tolta).
-I preset non cambiano.
+3.278.0
+Registratore: tasti nuovi per insegnare alla IA altri suoni.
+Mentre registri una partita: F6 = cassa (loot box), F9 = hit marker, F4 = sparo lontano (oltre a F8 passo, F7 passo non sentito, F5 errore).
+Il conteggio dei segni si vede sotto REC. Il suono e i preset non cambiano.
