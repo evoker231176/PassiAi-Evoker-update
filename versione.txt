@@ -1,4 +1,3 @@
-3.264.0
-Mod Easy Tune: Resto, Durata e Ignora del rilevatore passi ora hanno valori suoi fissi (Resto 3, Durata 4, Ignora 10).
-Prima erano in comune con gli altri preset: se li cambiavi su Mod Calcolato Lontani, cambiava anche Mod Easy Tune. Ora non succede piu.
-Gli altri preset non cambiano.
+3.265.0
+Nell'app non compare piu il nome Rara: dove c'era scritto Rara ora c'e' scritto Dark (pagine, tabelle, plugin, messaggi).
+E' cambiata solo la scritta sullo schermo: file, percorsi, preset e suono restano identici.
