@@ -1,6 +1,7 @@
-3.279.0
-Prima versione della IA degli SPARI LONTANI (dai tuoi segni F4).
-Nel pannello di Mod Easy Tune e Mod Easy Tune Texture, Distant Gunshot Tame ora funziona: quando la IA riconosce uno sparo lontano lo abbassa (fino a -10 dB). Mai durante un passo.
-Di base e' a 0 (spento): alzalo tu per provarlo.
-E' allenata su una sola partita: con piu registrazioni con F4 migliora.
-La IA dei passi non e' cambiata. Gli altri preset non cambiano.
+3.280.0
+- Spari lontani: nuova IA SEPARATA, che riconosce solo gli spari lontani. La IA dei passi resta quella di prima, identica.
+- Distant Gunshot Tame (solo nei preset Easy Tune) abbassa SOLO il rimbombo basso degli spari lontani, sotto 100 Hz.
+- La zona dei passi non viene toccata: sopra 200 Hz cambia meno di mezzo dB, sopra 300 Hz niente.
+- In piu': se la IA dei passi sente anche solo un possibile passo, la IA degli spari sta ferma.
+- Slider messo a 10 (consigliato). Mod Calcolato Lontani e gli altri preset non cambiano.
+- Puoi allenare la IA degli spari con le tue registrazioni (tasto F4) usando l'Allenatore v5.
