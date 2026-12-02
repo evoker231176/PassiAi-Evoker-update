@@ -1,4 +1,5 @@
-3.271.0
-Mod Easy Tune: i tuoi passi tornano bassi.
-Nuova manopola My Steps Tame (di base 10): abbassa i tuoi passi (il tac dello sprint) con la spia, come prima della 3.270.
-I tuoi spari restano solo su Dark Shots (My Weapon Tame, Gunfire Ignore, Suppression Depth). Gli altri preset non cambiano.
+3.272.0
+Mod Easy Tune: ora puoi abbassare i tuoi spari di piu, se vuoi.
+My Weapon Tame va da 0 a 15: fino a 10 e' come prima (10 = come Mod Calcolato Lontani, -18 dB); da 11 a 15 scende ancora (fino a -30 dB) e prende anche gli spari meno forti.
+Attenzione: sopra 10, nelle sparatorie vicine si abbassa un attimo anche il resto.
+Mod Calcolato Lontani e gli altri preset suonano identici (controllato).
