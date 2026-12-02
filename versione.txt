@@ -1,7 +1,5 @@
-3.255.0
-Tolto il preset Plus. Al suo posto: Mod Calcolato Lontani 2. Il tuo Mod Calcolato Lontani resta identico.
-Il Lontani 2 e' una copia esatta del tuo (stessi settaggi) con:
-1) 40 campane nuove calcolate sulla tua partita vera (passi segnati con F8, i lontani pesano il doppio, udito, correzione Zero 2, spunto Insured: 1,2-1,6 kHz fermo). Stesse frequenze e stessa Q 2.
-2) Passi da dietro piu forti (+1,5 dB, +1 dB sopra 2,5 kHz): arrivano forti come quelli davanti.
-3) Nitidezza solo sul passo e non sul fruscio, ma con il Corpo pieno come nel tuo preset (il Plus era sottile per questo).
-Stesso volume del tuo preset. In simulazione: passi lontani +2 dB, fruscio su e giu circa un terzo in meno, tetto uguale.
+3.256.0
+Mod Calcolato Lontani 2 corretto: i passi si sentivano piano.
+Le campane tra 1 e 2,7 kHz (la botta del passo) tornano come nel tuo Mod Calcolato Lontani. Il resto delle campane nuove resta.
+In simulazione i passi ora sono un po' piu forti del tuo preset (circa +1 dB), i lontani +1,5 dB, il fruscio su e giu circa un terzo in meno, stesso volume generale.
+Mod Calcolato Lontani non e' stato toccato.
