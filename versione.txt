@@ -1,5 +1,4 @@
-3.284.0
-- Distant Gunshot Tame (solo preset Easy Tune): adesso abbassa lo sparo lontano INTERO, non solo il rimbombo basso.
-- Si ferma se la IA dei passi sente anche solo un possibile passo.
-- Nella prova sulla tua partita: 20 spari lontani su 31 presi, 0 passi su 93 toccati.
-- Se senti i passi abbassarsi, metti lo slider a 0 e torna come prima.
+3.285.0
+- Volume dei preset Easy Tune: -5/-6 abbassano di nuovo davvero, anche i suoni forti (spari, esplosioni).
+- Quando abbassi il volume, scende della stessa quantita' anche il tetto: tutto il suono si abbassa uguale.
+- A 0 dB o piu' su: identico a prima. Il suono e i preset non cambiano.
