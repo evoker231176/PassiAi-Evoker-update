@@ -1,4 +1,5 @@
-3.283.0
-- Dark 16: lo slider del Volume finale adesso scende fino a -40 dB (prima si fermava a -12).
-- Tutto a sinistra = MUTO (silenzio).
-- I volumi salvati restano uguali: il suono non cambia finche' non muovi lo slider. Nient'altro toccato.
+3.284.0
+- Distant Gunshot Tame (solo preset Easy Tune): adesso abbassa lo sparo lontano INTERO, non solo il rimbombo basso.
+- Si ferma se la IA dei passi sente anche solo un possibile passo.
+- Nella prova sulla tua partita: 20 spari lontani su 31 presi, 0 passi su 93 toccati.
+- Se senti i passi abbassarsi, metti lo slider a 0 e torna come prima.
