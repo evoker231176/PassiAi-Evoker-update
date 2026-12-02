@@ -1,3 +1,7 @@
-3.269.0
-Mod Easy Tune: il titolo del pannello ora e' "Easy Tune (stile Dark)". Tolti i riferimenti a Insured dalle scritte.
-Contiene anche tutto della 3.268 (scritte sotto gli slider, raffica, boati, texture). Nient'altro cambia.
+3.270.0
+Mod Easy Tune: i tuoi spari ora li abbassa SOLO Dark Shots (lo stesso di Mod Calcolato Lontani).
+Tolti il mio rilevatore di spari, la spia e la parte profonda: un sistema solo.
+- My Weapon Tame: quanto Dark Shots abbassa gli spari (a 10 come in Mod Calcolato Lontani, a 0 spento).
+- Gunfire Ignore: quanto dura l'abbassamento dopo uno sparo (da 60 a 360 ms) e blocca la IA dei passi sugli spari.
+- Suppression Depth: quanto forte deve essere un suono per essere preso come sparo.
+Quando muovi una di queste tre manopole l'audio si ferma un istante (il plugin si ricarica). Gli altri preset non cambiano.
