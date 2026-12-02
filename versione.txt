@@ -1,7 +1,3 @@
-3.268.0
-Mod Easy Tune:
-- Sotto ogni slider c'e' scritto cosa fa.
-- I tuoi spari: modo raffica (tiene giu anche i colpi dopo il primo e la coda), My Weapon Tame a 10 ora arriva a -24 dB, Gunfire Ignore di base a 5 (con Suppression Depth fino a circa -35 dB).
-- Bombardamenti: Explosion Tame di base a 6 (i bassi dei boati giu).
-- Texture: Listen High di base a 4000 Hz e una spinta fissa leggera a 4-8 kHz con Step Clarity.
-Questi nuovi valori di base vengono messi una volta sola. Gli altri preset non cambiano.
+3.269.0
+Mod Easy Tune: il titolo del pannello ora e' "Easy Tune (stile Dark)". Tolti i riferimenti a Insured dalle scritte.
+Contiene anche tutto della 3.268 (scritte sotto gli slider, raffica, boati, texture). Nient'altro cambia.
