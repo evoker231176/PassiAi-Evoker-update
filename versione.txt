@@ -1,3 +1,6 @@
-3.265.0
-Nell'app non compare piu il nome Rara: dove c'era scritto Rara ora c'e' scritto Dark (pagine, tabelle, plugin, messaggi).
-E' cambiata solo la scritta sullo schermo: file, percorsi, preset e suono restano identici.
+3.266.0
+Mod Easy Tune: aggiunto l'EQ, come Insured.
+- CUFFIA: scegli la tua cuffia (7Hz Salnotes Zero 2, KZ ZS10 Pro X, oppure nessuna correzione). La correzione la rende neutra, presa dalle misure pubbliche della cuffia.
+- EQ passi e texture: sopra la cuffia neutra, una curva calcolata sulle tue partite per far risaltare passi e texture (2-6 kHz su, niente fango sotto, alti puliti). Si puo spegnere.
+Di base: Zero 2 e EQ passi accesi. Il volume del fondo resta uguale.
+Gli altri preset non cambiano.
