@@ -1,6 +1,5 @@
-3.274.0
-Nuovo preset nel Dark 16: Mod Easy Tune Texture. Gli altri preset (compresi Mod Easy Tune e Mod Dark Texture) non sono stati toccati (controllato).
-E' il gemello di Mod Easy Tune: stesso pannello con tutte le manopole, ma con valori suoi (se cambi qui, Mod Easy Tune non cambia). In piu:
-- Timbro tipo radio (al posto di "EQ passi e texture"): medi avanti, bassi tagliati, alti un filo giu, sopra la correzione della cuffia.
-- Texture: Dark Step + Exciter dentro, comandati da Step Clarity (0 = spenti, 10 = forti).
-- Direzione: davanti un filo piu basso e piu brillante, dietro +1,5 dB.
+3.275.0
+Mod Dark Texture: tolti gli scoppiettii sul vento e su certi rumori del gioco.
+- Exciter da 0,8 a 0,55: sui rumori tipo vento creava una grana che scoppiettava.
+- Volume del preset -2 dB: il limitatore finale lavorava 3 volte piu che in Mod Calcolato Lontani e schiacciava i picchi.
+Gli altri preset non cambiano.
