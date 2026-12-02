@@ -1,8 +1,7 @@
-3.267.0
-Mod Easy Tune: i tuoi spari ora si abbassano davvero, come fa Insured.
-Un rilevatore di spari riconosce i colpi forti e improvvisi che arrivano davanti (la tua arma) e li abbassa, con 2 ms di anticipo per prendere anche l'attacco del colpo.
-- My Weapon Tame: quanto si abbassa il colpo (a 10: -18 dB, a 5: -9 dB).
-- Gunfire Ignore: quanto dura l'abbassamento dopo il colpo (da 40 a 240 ms). Sopra 0, con Enhanced acceso, attiva Suppression Depth.
-- Suppression Depth: fino a -12 dB in piu sui tuoi colpi (a 10 + 10: fino a circa -29 dB).
-Provato su una tua partita: circa 10 colpi al minuto riconosciuti, 1 solo passo nemico su 83 toccato per sbaglio.
-Gli altri preset non cambiano.
+3.268.0
+Mod Easy Tune:
+- Sotto ogni slider c'e' scritto cosa fa.
+- I tuoi spari: modo raffica (tiene giu anche i colpi dopo il primo e la coda), My Weapon Tame a 10 ora arriva a -24 dB, Gunfire Ignore di base a 5 (con Suppression Depth fino a circa -35 dB).
+- Bombardamenti: Explosion Tame di base a 6 (i bassi dei boati giu).
+- Texture: Listen High di base a 4000 Hz e una spinta fissa leggera a 4-8 kHz con Step Clarity.
+Questi nuovi valori di base vengono messi una volta sola. Gli altri preset non cambiano.
