@@ -1,6 +1,8 @@
-3.266.0
-Mod Easy Tune: aggiunto l'EQ, come Insured.
-- CUFFIA: scegli la tua cuffia (7Hz Salnotes Zero 2, KZ ZS10 Pro X, oppure nessuna correzione). La correzione la rende neutra, presa dalle misure pubbliche della cuffia.
-- EQ passi e texture: sopra la cuffia neutra, una curva calcolata sulle tue partite per far risaltare passi e texture (2-6 kHz su, niente fango sotto, alti puliti). Si puo spegnere.
-Di base: Zero 2 e EQ passi accesi. Il volume del fondo resta uguale.
+3.267.0
+Mod Easy Tune: i tuoi spari ora si abbassano davvero, come fa Insured.
+Un rilevatore di spari riconosce i colpi forti e improvvisi che arrivano davanti (la tua arma) e li abbassa, con 2 ms di anticipo per prendere anche l'attacco del colpo.
+- My Weapon Tame: quanto si abbassa il colpo (a 10: -18 dB, a 5: -9 dB).
+- Gunfire Ignore: quanto dura l'abbassamento dopo il colpo (da 40 a 240 ms). Sopra 0, con Enhanced acceso, attiva Suppression Depth.
+- Suppression Depth: fino a -12 dB in piu sui tuoi colpi (a 10 + 10: fino a circa -29 dB).
+Provato su una tua partita: circa 10 colpi al minuto riconosciuti, 1 solo passo nemico su 83 toccato per sbaglio.
 Gli altri preset non cambiano.
