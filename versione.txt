@@ -1,7 +1,6 @@
-3.273.0
-Nuovo preset nel Dark 16: Mod Dark Texture. Gli altri preset non sono stati toccati (controllato).
-E' fatto sulla catena di Mod Calcolato Lontani (stessi plugin, compresi Dark Shots per i tuoi spari) con:
-- Timbro tipo radio: medi 0,6-3,5 kHz in avanti, bassi tagliati, alti un filo giu. Con la correzione delle Zero 2.
-- Texture piu forti: Dark Step sulla banda alta del passo ed Exciter piu forte (grana di ghiaia, ferro, cemento).
-- Direzione: il davanti un filo piu basso e piu brillante, il dietro +1,5 dB, cosi davanti e dietro si distinguono meglio.
-Parte con il tuo volume, Ninja e Ambience di Mod Calcolato Lontani.
+3.274.0
+Nuovo preset nel Dark 16: Mod Easy Tune Texture. Gli altri preset (compresi Mod Easy Tune e Mod Dark Texture) non sono stati toccati (controllato).
+E' il gemello di Mod Easy Tune: stesso pannello con tutte le manopole, ma con valori suoi (se cambi qui, Mod Easy Tune non cambia). In piu:
+- Timbro tipo radio (al posto di "EQ passi e texture"): medi avanti, bassi tagliati, alti un filo giu, sopra la correzione della cuffia.
+- Texture: Dark Step + Exciter dentro, comandati da Step Clarity (0 = spenti, 10 = forti).
+- Direzione: davanti un filo piu basso e piu brillante, dietro +1,5 dB.
