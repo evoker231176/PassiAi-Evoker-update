@@ -1,5 +1,6 @@
-3.261.0
-Mod Calcolato Lontani 3:
-- Niente pompaggio: invece di alzare lati, sopra e dietro, abbasso il davanti (dove ci sono i tuoi spari e i tuoi passi) di 2,5 dB. Dietro resta un filo piu forte e piu nitido.
-- Timbro ancora piu asciutto, nitido e scavato: medio-bassi 150-450 Hz piu giu (-6,5 dB), rimbombi sotto 80 Hz piu tagliati, 3,7-5 kHz un filo piu su. La botta del passo 1-2,7 kHz resta uguale.
+3.262.0
+Mod Calcolato Lontani 3: i passi nemici tornano.
+- Il corpo del passo (150-950 Hz, dove c'e' il tonfo e il passo lontano) e' di nuovo come nel tuo Mod Calcolato Lontani. Resta tagliato solo sotto i 150 Hz (rimbombo): asciutto ma con il passo pieno.
+- Il davanti abbassato solo di 1 dB invece di 2,5: i nemici davanti si sentono di nuovo.
+- Volume del preset rimesso come il tuo Mod Calcolato Lontani.
 Mod Calcolato Lontani e Lontani 2 restano come sono.
