@@ -1,5 +1,7 @@
-3.272.0
-Mod Easy Tune: ora puoi abbassare i tuoi spari di piu, se vuoi.
-My Weapon Tame va da 0 a 15: fino a 10 e' come prima (10 = come Mod Calcolato Lontani, -18 dB); da 11 a 15 scende ancora (fino a -30 dB) e prende anche gli spari meno forti.
-Attenzione: sopra 10, nelle sparatorie vicine si abbassa un attimo anche il resto.
-Mod Calcolato Lontani e gli altri preset suonano identici (controllato).
+3.273.0
+Nuovo preset nel Dark 16: Mod Dark Texture. Gli altri preset non sono stati toccati (controllato).
+E' fatto sulla catena di Mod Calcolato Lontani (stessi plugin, compresi Dark Shots per i tuoi spari) con:
+- Timbro tipo radio: medi 0,6-3,5 kHz in avanti, bassi tagliati, alti un filo giu. Con la correzione delle Zero 2.
+- Texture piu forti: Dark Step sulla banda alta del passo ed Exciter piu forte (grana di ghiaia, ferro, cemento).
+- Direzione: il davanti un filo piu basso e piu brillante, il dietro +1,5 dB, cosi davanti e dietro si distinguono meglio.
+Parte con il tuo volume, Ninja e Ambience di Mod Calcolato Lontani.
