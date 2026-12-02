@@ -1,6 +1,5 @@
-3.259.0
-Mod Calcolato Lontani 3 corretto:
-- Timbro asciutto e scavato: bassi e medio-bassi giu (niente rimbombo e fango), la botta del passo 1-2,7 kHz uguale, 3,4-6 kHz piu nitido. Volume compensato.
-- Passi da tutte le direzioni piu forti rispetto al davanti (dove ci sono i tuoi spari e i tuoi passi): lati, sopra e larghi +2,5 dB, dietro +3 dB e piu nitidi.
-- Correzione: i canali dietro sono il 7 e l'8 (verificato sulla tua partita), nella 3.258 avevo alzato per sbaglio i lati.
-Mod Calcolato Lontani e Mod Calcolato Lontani 2 restano come sono.
+3.260.0
+Mod Calcolato Lontani 3: tolto il pompaggio.
+Nella 3.259 alzavo i canali di lato, sopra e dietro: il volume totale saliva e il limitatore dei picchi e il tetto lavoravano di piu, e il suono pompava.
+Ora faccio il contrario: abbasso il davanti (dove ci sono i tuoi spari e i tuoi passi) di 2,5 dB. La differenza tra davanti e le altre direzioni resta uguale, ma il volume totale e' piu basso e non pompa. Dietro resta un filo piu forte e piu nitido.
+Mod Calcolato Lontani e Lontani 2 restano come sono.
