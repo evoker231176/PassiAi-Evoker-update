@@ -1,5 +1,3 @@
-3.281.0
-- Volume finale: adesso funziona davvero sui preset Easy Tune (Mod Easy Tune e Mod Easy Tune Texture).
-- Prima il volume veniva messo in mezzo alla catena, poi il livellatore e il tetto lo "mangiavano" e non sentivi differenza.
-- Ora il Volume finale si applica DOPO il livellatore e il tetto: se abbassi, abbassa; se alzi, alza.
-- Tocca SOLO i due preset Easy Tune. Mod Calcolato Lontani, Dark Texture, Radio e gli altri restano identici.
+3.282.0
+- Torna tutto ESATTAMENTE come la 3.280 (stesso suono, stesso volume).
+- Tolta la modifica del volume della 3.281: cambiava il suono e, con lo slider al minimo, toglieva l'audio.
