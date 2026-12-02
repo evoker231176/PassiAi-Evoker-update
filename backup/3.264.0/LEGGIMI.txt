@@ -1,0 +1,8 @@
+BACKUP PassiAI Evoker 3.264.0 (2 dicembre 2026)
+Versione con: Mod Easy Tune, Mod Calcolato Lontani, Lontani 2, Lontani 3, IA dei passi della 3.249.
+
+Per tornare a questa versione:
+1) Chiudi PassiAI Evoker.
+2) Scarica PassiAI_Evoker.exe da questa cartella.
+3) Mettilo al posto di quello nella cartella dell'app (dove l'hai installata).
+4) Riapri l'app. Impostazioni, preset e cavi restano.
