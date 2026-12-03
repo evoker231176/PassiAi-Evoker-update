@@ -1,4 +1,3 @@
-3.301.0
-- Timbro "Telefono / walkie-talkie": un filo di corpo in piu', leggero.
-- A 300 Hz da -3.4 a +0.5 dB, a 150 Hz da -22 a -12 dB. Medi e acuti del walkie-talkie uguali, stesso volume medio.
-- Gli altri timbri e il resto non cambiano.
+3.302.0
+- Regolazioni ATK: tolto l'avviso rosso "conflicting ID" (ogni slider ha il suo nome interno unico).
+- Timbro Telefono / walkie-talkie con un filo di corpo (dalla 3.301).
