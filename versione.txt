@@ -1,7 +1,4 @@
-3.300.0
-- ATK: nuova scheda "Regolazioni ATK" (motore Charlie o Bravo). Muovi le regolazioni di ATK dal vivo con gli slider.
-- Prima i gruppi principali con i nomi in italiano (Passi, La tua arma, Spari ed esplosioni, Surround, Tono, Uscita), poi "Mostra TUTTE le regolazioni" con la ricerca.
-- In giallo quello che hai cambiato, tra parentesi com'era.
-- "Salva come nuovo preset": crea un preset NUOVO col nome che scegli. I tuoi preset esistenti non vengono mai sovrascritti.
-- "Torna com'era": rimette il preset di partenza.
-- Funziona con la modalita' ATK accesa (deve suonare).
+3.301.0
+- Timbro "Telefono / walkie-talkie": un filo di corpo in piu', leggero.
+- A 300 Hz da -3.4 a +0.5 dB, a 150 Hz da -22 a -12 dB. Medi e acuti del walkie-talkie uguali, stesso volume medio.
+- Gli altri timbri e il resto non cambiano.
