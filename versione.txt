@@ -1,4 +1,6 @@
-3.293.0
-- Mod Easy Tune Texture: PASSI LONTANI. Quando la IA sente un passo, guarda quanto esce sopra il rumore del gioco.
-- Passo lontano o coperto: fino a +6 dB in piu'. Passo vicino e forte: niente in piu', resta come prima.
-- Non dipende dal volume. Gli altri preset non cambiano.
+3.294.0
+- NUOVO: SCATOLA NERA. L'app tiene sempre in memoria gli ultimi 30 secondi (audio in 3 punti + misure ogni 10 ms).
+- Quando senti uno scoppiettio, un vuoto, il pompaggio o una direzione sbagliata premi F3 (anche dentro il gioco).
+- Salva in Documenti\PassiAI Evoker\Diagnostica\evento_... : mandami quella cartella e ti dico chi l'ha causato e se si puo' correggere.
+- Anche dal pulsante in Impostazioni (sezione diagnostica): "Salva adesso" e "Apri cartella scatola nera".
+- Non cambia il suono e non manda niente a nessuno: i file restano sul tuo PC.
