@@ -1,5 +1,3 @@
-3.289.0
-- Il suono torna ESATTAMENTE come la 3.283 (prima delle prove di stasera su volume e spari lontani).
-- Tetto fisso come prima, niente -6 interni, spari lontani: di nuovo solo il rimbombo basso.
-- Resta solo lo slider del volume che scende fino a -40 (tutto a sinistra = muto).
-- Se avevi usato la 3.288, lo slider di Mod Easy Tune Texture torna al numero di prima.
+3.290.0
+- Torna ESATTAMENTE come la 3.288 (tetto fisso, Mod Easy Tune Texture -6 dB interni, spari lontani interi).
+- Lo slider di Mod Easy Tune Texture torna al numero che aveva con la 3.288.
