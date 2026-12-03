@@ -1,5 +1,4 @@
-3.292.0
-- Mod Easy Tune Texture: tolto il +2 dB fisso.
-- Al suo posto: TEXTURE QUANDO SERVE. Tra 2 e 10 kHz alza fino a +4 dB solo quando un dettaglio esce sopra il fondo (corde, vestiti, superfici). Il fruscio fermo non sale.
-- Sui passi non cambia niente: li' lavora gia' Step Clarity come prima.
-- Gli altri preset non cambiano.
+3.293.0
+- Mod Easy Tune Texture: PASSI LONTANI. Quando la IA sente un passo, guarda quanto esce sopra il rumore del gioco.
+- Passo lontano o coperto: fino a +6 dB in piu'. Passo vicino e forte: niente in piu', resta come prima.
+- Non dipende dal volume. Gli altri preset non cambiano.
