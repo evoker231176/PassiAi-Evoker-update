@@ -1,6 +1,4 @@
-3.298.0
-- Easy Tune (Mod Easy Tune, Texture, Pulito): nuovo menu TIMBRO sotto la cuffia, uno solo alla volta.
-- Timbri: Spento, Radio leggera, Radio, Radio forte, Scatolato, Telefono / walkie-talkie, Passi croccanti, Caldo / pieno.
-- "Radio" suona IDENTICO a prima (era l'interruttore "Timbro tipo radio").
-- Parte da quello che avevi: Texture e Pulito su Radio (o Spento se l'avevi spento), Mod Easy Tune su Spento. Il suono non cambia finche' non scegli tu.
-- Ogni timbro tiene lo stesso volume medio (se alza, abbassa il totale), cosi' non gracchia.
+3.299.0
+- Mod Easy Tune Pulito: lo slider del volume ora funziona come negli altri preset.
+- Tolti i -6 dB nascosti che il Pulito si era portato dietro dal Texture.
+- Il tuo slider del Pulito e' stato spostato di -6 una volta sola (es. +9 diventa +3): il volume che senti resta identico.
