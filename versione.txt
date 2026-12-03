@@ -1,3 +1,4 @@
-3.290.0
-- Torna ESATTAMENTE come la 3.288 (tetto fisso, Mod Easy Tune Texture -6 dB interni, spari lontani interi).
-- Lo slider di Mod Easy Tune Texture torna al numero che aveva con la 3.288.
+3.291.0
+- Mod Easy Tune Texture: spinta di base +2 dB sopra i 4 kHz, sempre accesa (corde, vestiti, equipaggiamento).
+- Quando la IA sente un passo, la spinta sale piena come prima: i passi non cambiano.
+- Gli altri preset non cambiano.
