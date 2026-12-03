@@ -1,3 +1,5 @@
-3.302.0
-- Regolazioni ATK: tolto l'avviso rosso "conflicting ID" (ogni slider ha il suo nome interno unico).
-- Timbro Telefono / walkie-talkie con un filo di corpo (dalla 3.301).
+3.303.0
+- ATK: nuovo preset "MW4 Dark" (motore Charlie). E' il tuo Classic LE Raw+ UltraLo KEMAR con il TONO RADIO.
+- Il tuo preset originale non viene toccato.
+- ATK, scheda Suono: nuovo menu "Timbro (dopo ATK)" (Spento, Radio leggera, Radio, Radio forte, Scatolato, Telefono, Passi croccanti, Caldo). Funziona con tutti i preset ATK, Charlie e Bravo.
+- Quando scegli MW4 Dark il timbro si mette da solo su Radio; con gli altri preset decidi tu (parte da Spento: suono uguale a prima).
