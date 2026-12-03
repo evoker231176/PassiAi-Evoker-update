@@ -1,4 +1,6 @@
-3.297.0
-- Mod Easy Tune Pulito: tornano Explosion Tame, Night Cap, Distant Gunshot Tame, Even Loudness ed Enhanced.
-- Partono da 0 / spenti, cosi' il suono pulito non cambia finche' non li alzi tu.
-- Gli altri preset non cambiano.
+3.298.0
+- Easy Tune (Mod Easy Tune, Texture, Pulito): nuovo menu TIMBRO sotto la cuffia, uno solo alla volta.
+- Timbri: Spento, Radio leggera, Radio, Radio forte, Scatolato, Telefono / walkie-talkie, Passi croccanti, Caldo / pieno.
+- "Radio" suona IDENTICO a prima (era l'interruttore "Timbro tipo radio").
+- Parte da quello che avevi: Texture e Pulito su Radio (o Spento se l'avevi spento), Mod Easy Tune su Spento. Il suono non cambia finche' non scegli tu.
+- Ogni timbro tiene lo stesso volume medio (se alza, abbassa il totale), cosi' non gracchia.
