@@ -1,8 +1,4 @@
-3.296.0
-- NUOVO preset Dark 16: "Mod Easy Tune Pulito". Gli altri preset non cambiano.
-- Audio FERMO: niente pezzi che alzano e abbassano da soli (niente va e viene).
-- Bombardamenti e bassi giu' FISSI (-8 dB sotto 150 Hz). Texture su FISSE (+3 dB tra 2 e 8 kHz).
-- Si muove solo la spinta sui passi quando la IA li sente (Footstep Focus, Step Clarity).
-- My Steps Tame lavora solo PRIMA della catena: non tocca piu' i nemici davanti e dietro (parte da 5).
-- Spenti in questo preset: Explosion Tame, Night Cap, IA spari lontani, Even Loudness, Enhanced, texture a scatti, passi lontani.
-- Timbro radiolina come Mod Easy Tune Texture.
+3.297.0
+- Mod Easy Tune Pulito: tornano Explosion Tame, Night Cap, Distant Gunshot Tame, Even Loudness ed Enhanced.
+- Partono da 0 / spenti, cosi' il suono pulito non cambia finche' non li alzi tu.
+- Gli altri preset non cambiano.
